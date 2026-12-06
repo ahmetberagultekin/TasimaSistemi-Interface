@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="TasimaSistemi.Lib/TasimaSistemi.Lib.csproj" />
+  <Project Path="TasimaSistemi.UI/TasimaSistemi.UI.csproj" />
+</Solution>

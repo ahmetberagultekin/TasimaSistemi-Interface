@@ -1,0 +1,12 @@
+C:\nesneyönelimprogram\TasimaSistemi.UI\TasimaSistemi.Lib\bin\Debug\net10.0\TasimaSistemi.Lib.deps.json
+C:\nesneyönelimprogram\TasimaSistemi.UI\TasimaSistemi.Lib\bin\Debug\net10.0\TasimaSistemi.Lib.dll
+C:\nesneyönelimprogram\TasimaSistemi.UI\TasimaSistemi.Lib\bin\Debug\net10.0\TasimaSistemi.Lib.pdb
+C:\nesneyönelimprogram\TasimaSistemi.UI\TasimaSistemi.Lib\obj\Debug\net10.0\TasimaSistemi.Lib.GeneratedMSBuildEditorConfig.editorconfig
+C:\nesneyönelimprogram\TasimaSistemi.UI\TasimaSistemi.Lib\obj\Debug\net10.0\TasimaSistemi.Lib.AssemblyInfoInputs.cache
+C:\nesneyönelimprogram\TasimaSistemi.UI\TasimaSistemi.Lib\obj\Debug\net10.0\TasimaSistemi.Lib.AssemblyInfo.cs
+C:\nesneyönelimprogram\TasimaSistemi.UI\TasimaSistemi.Lib\obj\Debug\net10.0\TasimaSistemi.Lib.csproj.CoreCompileInputs.cache
+C:\nesneyönelimprogram\TasimaSistemi.UI\TasimaSistemi.Lib\obj\Debug\net10.0\TasimaSistemi.Lib.dll
+C:\nesneyönelimprogram\TasimaSistemi.UI\TasimaSistemi.Lib\obj\Debug\net10.0\refint\TasimaSistemi.Lib.dll
+C:\nesneyönelimprogram\TasimaSistemi.UI\TasimaSistemi.Lib\obj\Debug\net10.0\TasimaSistemi.Lib.pdb
+C:\nesneyönelimprogram\TasimaSistemi.UI\TasimaSistemi.Lib\obj\Debug\net10.0\ref\TasimaSistemi.Lib.dll
+C:\nesneyönelimprogram\TasimaSistemi.UI\TasimaSistemi.Lib\obj\Debug\net10.0\TasimaSi.E4505821.Up2Date
